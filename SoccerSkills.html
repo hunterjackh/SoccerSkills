@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Skills Pro | Master the Beautiful Game</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.75)), 
+                        url('https://picsum.photos/id/1015/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .skill-card {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-emerald-600 rounded-2xl flex items-center justify-center text-white text-3xl">
+                    ⚽
+                </div>
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">SoccerSkills</h1>
+                    <p class="text-xs text-gray-500 -mt-1">Pro • Practice • Perform</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#" class="text-gray-700 hover:text-emerald-600 transition">Home</a>
+                <a href="#skills" class="text-gray-700 hover:text-emerald-600 transition">Skills</a>
+                <a href="#drills" class="text-gray-700 hover:text-emerald-600 transition">Drills</a>
+                <a href="#" class="text-gray-700 hover:text-emerald-600 transition">Training</a>
+            </div>
+            
+            <button onclick="document.getElementById('skills').scrollIntoView({ behavior: 'smooth' })"
+                    class="bg-emerald-600 hover:bg-emerald-700 text-white px-7 py-3 rounded-2xl font-semibold flex items-center gap-2 transition">
+                <i class="fa-solid fa-futbol"></i>
+                Start Learning
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 leading-tight">
+                Master Soccer Skills<br>Like a Pro
+            </h1>
+            <p class="text-2xl md:text-3xl text-gray-200 mb-10 max-w-3xl mx-auto">
+                From basic fundamentals to advanced techniques — improve your game with expert tips and proven training methods.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="document.getElementById('skills').scrollIntoView({ behavior: 'smooth' })"
+                        class="bg-white text-gray-900 hover:bg-gray-100 px-10 py-4 rounded-3xl text-lg font-semibold flex items-center justify-center gap-3 transition">
+                    <i class="fa-solid fa-list-check"></i>
+                    Explore Skills
+                </button>
+                <button class="border border-white hover:bg-white/10 px-10 py-4 rounded-3xl text-lg font-semibold transition">
+                    Watch Training Video
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-20">
+        
+        <!-- Introduction -->
+        <div class="max-w-3xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">Essential Soccer Skills</h2>
+            <p class="text-lg text-gray-600">
+                Whether you're a beginner or an aspiring player, these core skills will help you dominate on the pitch.
+            </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <section id="skills" class="mb-24">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-emerald-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">⚽</div>
+                        <h3 class="text-2xl font-bold mb-3">1. Dribbling</h3>
+                        <p class="text-gray-600">Master close ball control and quick changes of direction. Keep your head up and use both feet.</p>
+                        <div class="mt-6 text-xs font-medium text-emerald-600">Key Moves: Step-over, Cruyff Turn, Roulette</div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-blue-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">🎯</div>
+                        <h3 class="text-2xl font-bold mb-3">2. Passing</h3>
+                        <p class="text-gray-600">Accurate short and long passes are the foundation of team play. Focus on technique and weight of the pass.</p>
+                        <div class="mt-6 text-xs font-medium text-blue-600">Types: Ground pass, Lob pass, Through ball</div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-red-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">🥅</div>
+                        <h3 class="text-2xl font-bold mb-3">3. Shooting</h3>
+                        <p class="text-gray-600">Power, accuracy, and composure in front of goal. Practice striking with both feet and different surfaces.</p>
+                        <div class="mt-6 text-xs font-medium text-red-600">Pro Tip: Aim for the corners</div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-amber-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">🛡️</div>
+                        <h3 class="text-2xl font-bold mb-3">4. Ball Control</h3>
+                        <p class="text-gray-600">First touch is everything. Learn to receive the ball under pressure and in tight spaces.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-purple-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">🛡️</div>
+                        <h3 class="text-2xl font-bold mb-3">5. Defending</h3>
+                        <p class="text-gray-600">Stay on your toes, maintain proper distance, and time your tackles perfectly.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-white rounded-3xl shadow-sm overflow-hidden border border-gray-100">
+                    <div class="h-2 bg-orange-500"></div>
+                    <div class="p-8">
+                        <div class="text-5xl mb-6">🧠</div>
+                        <h3 class="text-2xl font-bold mb-3">6. Heading</h3>
+                        <p class="text-gray-600">Use your forehead, keep eyes open, and generate power from your neck and core.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Tips -->
+        <section id="drills" class="bg-white rounded-3xl p-10 md:p-16 mb-20">
+            <h3 class="text-3xl font-bold text-center mb-12">Advanced Training Tips</h3>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="flex gap-6">
+                    <span class="text-4xl font-bold text-gray-300">07</span>
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Practice with Both Feet</h4>
+                        <p class="text-gray-600">Great players are ambidextrous. Dedicate time to your weaker foot every session.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <span class="text-4xl font-bold text-gray-300">08</span>
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Speed & Agility</h4>
+                        <p class="text-gray-600">Use ladder drills, cone exercises, and sprint training to improve quickness.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <span class="text-4xl font-bold text-gray-300">09</span>
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Game Intelligence</h4>
+                        <p class="text-gray-600">Learn to read the game, anticipate movements, and make better decisions under pressure.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <span class="text-4xl font-bold text-gray-300">10</span>
+                    <div>
+                        <h4 class="font-semibold text-xl mb-2">Mental Strength</h4>
+                        <p class="text-gray-600">Stay focused, confident, and composed — especially in high-pressure moments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <div class="bg-gradient-to-br from-emerald-600 to-teal-600 text-white rounded-3xl p-12 md:p-20 text-center">
+            <h3 class="text-4xl font-bold mb-4">Ready to Level Up Your Game?</h3>
+            <p class="text-xl max-w-2xl mx-auto mb-10">
+                Consistent practice beats talent when talent doesn't practice. Start training today!
+            </p>
+            <button onclick="alert('Great choice! Keep practicing and never stop improving ⚽')"
+                    class="bg-white text-emerald-700 hover:bg-gray-100 px-12 py-5 rounded-3xl font-bold text-lg transition">
+                Commit to Daily Training
+            </button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3 text-white mb-6">
+                        <span class="text-4xl">⚽</span>
+                        <span class="text-2xl font-bold">SoccerSkills</span>
+                    </div>
+                    <p class="text-sm">Helping players improve since 2025.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Skills</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white">Dribbling</a></li>
+                        <li><a href="#" class="hover:text-white">Shooting</a></li>
+                        <li><a href="#" class="hover:text-white">Passing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Training</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#" class="hover:text-white">Beginner Drills</a></li>
+                        <li><a href="#" class="hover:text-white">Pro Techniques</a></li>
+                        <li><a href="#" class="hover:text-white">Fitness Tips</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-6">Follow Us</h4>
+                    <div class="flex gap-5 text-2xl">
+                        <i class="fa-brands fa-instagram hover:text-pink-400 cursor-pointer transition"></i>
+                        <i class="fa-brands fa-youtube hover:text-red-500 cursor-pointer transition"></i>
+                        <i class="fa-brands fa-tiktok hover:text-white cursor-pointer transition"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center text-xs mt-16 pt-8 border-t border-gray-800">
+                © 2026 SoccerSkills Pro • Made for passionate players
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        console.log("%c⚽ Soccer Skills webpage loaded successfully!", "color: #10b981; font-weight: bold");
+    </script>
+</body>
+</html>
